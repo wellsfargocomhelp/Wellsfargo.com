@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELLS FARGO</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fff;
+}
+
+/* HEADER */
+header {
+    height: 95px;
+    background: #cc0000;
+    border-bottom: 5px solid #f4c400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.menu-button {
+    position: absolute;
+    right: 18px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+}
+
+.menu-button span {
+    display: block;
+    height: 3px;
+    width: 32px;
+    background: white;
+    margin: 6px 0;
+}
+
+/* MAIN */
+main {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 22px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.notice {
+    background: #fff8e5;
+    border: 1px solid #e5d6a5;
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.section {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 28px 22px;
+    margin-bottom: 25px;
+}
+
+/* ===== MODERN LOGIN SECTION ===== */
+.modern-login {
+    text-align: center;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.modern-login .input-group {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.modern-login input[type="text"],
+.modern-login input[type="password"] {
+    width: 100%;
+    height: 52px;
+    padding: 0 20px;
+    border: 1.5px solid #bbb;
+    border-radius: 26px;
+    background: #ffffff;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+}
+
+.modern-login input[type="password"] {
+    padding-right: 70px;
+}
+
+.modern-login input:focus {
+    border-color: #999;
+}
+
+.modern-login .show-password {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #1769aa;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: underline;
+    cursor: pointer;
+    user-select: none;
+}
+
+.modern-login .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0 10px 4px;
+    text-align: left;
+}
+
+.modern-login .checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1769aa;
+}
+
+.modern-login .checkbox-group label {
+    font-size: 15px;
+    color: #333;
+}
+
+.modern-login .security-note {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #666;
+    text-align: left;
+    margin: 0 0 30px 4px;
+}
+
+/* Sign on button - default (gray) */
+.modern-login .sign-on-btn {
+    display: block;
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 26px;
+    background-color: #e0e0e0;
+    color: #888;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+    line-height: 52px;
+    margin-bottom: 16px;
+    cursor: not-allowed;
+    transition: all 0.25s ease;
+}
+
+/* Sign on button - active (red) */
+.modern-login .sign-on-btn.active {
+    background-color: #c41230;
+    color: white;
+    cursor: pointer;
+}
+
+.modern-login .sign-on-btn.active:hover {
+    background-color: #a80f28;
+}
+
+.modern-login .or-divider {
+    color: #666;
+    font-size: 15px;
+    margin: 10px 0 16px;
+}
+
+.modern-login .passkey-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 26px;
+    background: #111;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-bottom: 26px;
+}
+
+.modern-login .passkey-btn span {
+    text-decoration: underline;
+}
+
+.modern-login .passkey-btn:hover {
+    background: #000;
+}
+
+.modern-login .passkey-note {
+    font-size: 14px;
+    line-height: 1.45;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.modern-login .forgot-link {
+    display: inline-block;
+    color: #1769aa;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.modern-login .forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* QUICK LINKS */
+.quick-links {
+    margin: 30px 0;
+}
+
+.quick-links h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.quick-links a {
+    display: block;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    color: #444;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.quick-links a:hover {
+    background: #f5f5f5;
+}
+
+/* DISCLOSURE */
+.disclosure {
+    border: 1px solid #bbb;
+    padding: 17px;
+    margin: 30px 0;
+}
+
+.disclosure h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.disclosure ul {
+    padding-left: 22px;
+}
+
+.disclosure li {
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.deposit {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 30px 0;
+}
+
+/* FOOTER */
+footer {
+    background: #f4f1ef;
+    border-top: 1px solid #ccc;
+    padding: 28px 5%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 15px;
+}
+
+footer a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    border-top: 1px solid #aaa;
+    margin-top: 28px;
+    padding-top: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* MENU */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 95px 0 0;
+    background: rgba(0,0,0,.45);
+    z-index: 20;
+}
+
+.overlay.active {
+    display: block;
+}
+
+.menu-panel {
+    background: white;
+    width: min(88%, 360px);
+    max-height: 65vh;
+    margin-left: auto;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.menu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu-top a {
+    color: #333;
+    text-decoration: none;
+}
+
+.close-menu {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.menu-search {
+    padding: 12px 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu-search input {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #aaa;
+}
+
+.menu-links a {
+    display: block;
+    padding: 15px 20px;
+    color: #444;
+    font-size: 16px;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-links a:hover {
+    background: #f5f5f5;
+}
+
+.menu-links a.hidden {
+    display: none;
+}
+
+@media(max-width: 400px) {
+    .logo {
+        font-size: 21px;
+    }
+    main {
+        padding: 27px 20px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    footer a {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">WELLS FARGO</div>
+    <button class="menu-button" onclick="openMenu()" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main>
+    <h1>Good morning</h1>
+
+    <!-- ========== LOGIN SECTION ========== -->
+    <section class="section">
+        <div class="modern-login">
+
+            <!-- Username -->
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" oninput="checkFields()">
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" oninput="checkFields()">
+                <span class="show-password" onclick="togglePassword()">Show</span>
+            </div>
+
+            <!-- Save username -->
+            <div class="checkbox-group">
+                <input type="checkbox" id="save-username">
+                <label for="save-username">Save username</label>
+            </div>
+
+            <p class="security-note">
+                To help keep your account secure, save your username only on devices that aren't used by other people.
+            </p>
+
+            <!-- Sign on button -->
+            <a href="https://connect.secure.wellsfargo.com/auth/login/present?origin=cob"
+               id="signOnBtn"
+               class="sign-on-btn"
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="return isFormReady()">
+                Sign on
+            </a>
+
+            <div class="or-divider">or</div>
+
+            <!-- Use a passkey -->
+            <a href="https://connect.secure.wellsfargo.com/auth/login/present?origin=cob"
+               class="passkey-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+                👤 <span>Use a passkey</span>
+            </a>
+
+            <p class="passkey-note">
+                Don't have one? Create a passkey after signing on and skip the password next time.
+            </p>
+
+            <!-- Forgot link -->
+            <a href="https://www.wellsfargo.com/help/"
+               class="forgot-link"
+               target="_blank"
+               rel="noopener noreferrer">
+                → Forgot username or password?
+            </a>
+
+        </div>
+    </section>
+    <!-- ========== END LOGIN SECTION ========== -->
+
+    <section class="quick-links">
+        <h2>Banking Services</h2>
+        <a href="https://www.wellsfargo.com/online-banking/">Online Banking</a>
+        <a href="https://www.wellsfargo.com/help/">Customer Service</a>
+        <a href="https://www.wellsfargo.com/locator/">ATMs and Locations</a>
+        <a href="https://www.wellsfargo.com/">Personal Banking</a>
+        <a href="https://www.wellsfargo.com/es/">Español</a>
+    </section>
+
+    <div class="disclosure">
+        <h2>Investment and Insurance Products are:</h2>
+        <ul>
+            <li>Not Insured by the FDIC or Any Federal Government Agency</li>
+            <li>Not a Deposit or Other Obligation of, or Guaranteed by, the Bank or Any Bank Affiliate</li>
+            <li>Subject to Investment Risks, Including Possible Loss of the Principal Amount Invested</li>
+        </ul>
+    </div>
+
+    <p class="deposit">
+        Deposit products offered by Wells Fargo Bank, N.A. Member FDIC.
+    </p>
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <a href="https://www.wellsfargo.com/">About Wells Fargo</a>
+        <a href="https://www.wellsfargo.com/">Report Email Fraud</a>
+        <a href="https://www.wellsfargo.com/">Online Access Agreement</a>
+        <a href="https://www.wellsfargo.com/">Security Center</a>
+        <a href="https://www.wellsfargo.com/privacy-security/">Privacy, Cookies, Security & Legal</a>
+        <a href="https://www.wellsfargo.com/sitemap/">Sitemap</a>
+        <a href="https://www.wellsfargo.com/">Do not sell or share my personal information</a>
+        <a href="https://www.wellsfargo.com/">Give Us Feedback</a>
+        <a href="https://www.wellsfargo.com/">Notice of Data Collection</a>
+        <a href="https://www.wellsfargo.com/es/">Español</a>
+    </div>
+    <div class="copyright">
+        © 1999 - 2026 Wells Fargo. All rights reserved. NMLSR ID 399801
+    </div>
+</footer>
+
+<!-- HAMBURGER MENU -->
+<div class="overlay" id="overlay" onclick="outsideClose(event)">
+    <div class="menu-panel">
+        <div class="menu-top">
+            <a href="https://www.wellsfargo.com/">Home</a>
+            <button class="close-menu" onclick="closeMenu()">×</button>
+        </div>
+        <div class="menu-search">
+            <input type="search" id="menuSearch" placeholder="Search..." oninput="searchMenu()">
+        </div>
+        <div class="menu-links" id="menuLinks">
+            <a href="https://www.wellsfargo.com/help/" target="_blank">Customer Service</a>
+            <a href="https://www.wellsfargo.com/locator/" target="_blank">ATMs / Locations</a>
+            <a href="https://www.wellsfargo.com/es/" target="_blank">Español</a>
+            <a href="https://www.wellsfargo.com/" target="_blank">Home</a>
+            <a href="https://www.wellsfargo.com/online-banking/" target="_blank">Online Banking</a>
+            <a href="https://www.wellsfargo.com/help/security-and-fraud/" target="_blank">Security Center</a>
+            <a href="https://www.wellsfargo.com/privacy-security/" target="_blank">Privacy and Security</a>
+            <a href="https://www.wellsfargo.com/sitemap/" target="_blank">Sitemap</a>
+            <a href="https://www.wellsfargo.com/" target="_blank">Official Website</a>
+        </div>
+    </div>
+</div>
+
+<script>
+function openMenu() {
+    document.getElementById("overlay").classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function closeMenu() {
+    document.getElementById("overlay").classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+function outsideClose(event) {
+    if (event.target.id === "overlay") {
+        closeMenu();
+    }
+}
+
+function searchMenu() {
+    const query = document.getElementById("menuSearch").value.toLowerCase();
+    document.querySelectorAll("#menuLinks a").forEach(link => {
+        link.classList.toggle("hidden", !link.textContent.toLowerCase().includes(query));
+    });
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeMenu();
+    }
+});
+
+/* Show / Hide Password */
+function togglePassword() {
+    const passwordInput = document.getElementById("password");
+    const showBtn = document.querySelector(".show-password");
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        showBtn.textContent = "Hide";
+    } else {
+        passwordInput.type = "password";
+        showBtn.textContent = "Show";
+    }
+}
+
+/* ===== Make Sign on button turn red when both fields have text ===== */
+function checkFields() {
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const signOnBtn = document.getElementById("signOnBtn");
+
+    if (username.length > 0 && password.length > 0) {
+        signOnBtn.classList.add("active");
+    } else {
+        signOnBtn.classList.remove("active");
+    }
+}
+
+function isFormReady() {
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value.trim();
+    
+    // Only allow click if both fields are filled
+    return username.length > 0 && password.length > 0;
+}
+</script>
+
+</body>
+</html>
